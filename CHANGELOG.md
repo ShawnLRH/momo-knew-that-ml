@@ -3,17 +3,18 @@
 - Seven-part structure (I Academy, II Classical ML, III Deep Learning, IV Transformers and Foundation Models,
   V Generative and Agentic AI, VI Professional AI Engineering, VII Graduation) with part divider pages and a
   "How to read this book" page (four reading paths). Chapter numbers are fixed IDs; reading order differs.
-- New chapters: 58 Self-Supervised Learning; 59 Elastic Net, Gaussian Processes and Bayesian Thinking;
-  60 Causal Inference; 61 Learning When the World Changes (active, online, continual, federated);
-  62 Deep RL by Hand (REINFORCE, DQN, actor-critic, PPO, reward hacking, offline RL); 63 Train a Tiny
-  Language Model for Real (SFT, DPO, RLVR/GRPO loops); 64 Distill, Merge and Scale Out;
-  65 Vector Database and Experiment Tracking; 66 A2A-style agents talking to agents.
+- New chapters (numbers as printed): 39 Self-Supervised Learning; 20 Elastic Net, Gaussian Processes and Bayesian Thinking;
+  21 Causal Inference; 26 Learning When the World Changes (active, online, continual, federated);
+  38 Deep RL by Hand (REINFORCE, DQN, actor-critic, PPO, reward hacking, offline RL); 46 Train a Tiny
+  Language Model for Real (SFT, DPO, RLVR/GRPO loops); 48 Distill, Merge and Scale Out;
+  62 Vector Database and Experiment Tracking; 55 A2A-style agents talking to agents.
+- Chapters are now numbered 0-66 in reading order (the seven parts), so the Contents and PDF bookmarks run in sequence.
 - December 2026 model appendix grown to 12 pages (language, media, speech, robotics, OCR, tabular, benchmarks),
   each entry with an official link. Press-only facts are marked as such. Undisclosed sizes are never guessed.
-- Notebooks for chapters 58-66 added (all executed, 0 failures). Extras pins: mlflow, chromadb, faiss-cpu.
+- Notebooks for the nine new chapters added (renamed ch00-ch66 to match the printed numbers) (all executed, 0 failures). Extras pins: mlflow, chromadb, faiss-cpu.
 ## Not done / not tested
-- Chapter 64 Colab snippets (CUDA timing, Triton) and Chapter 48 Anthropic tool loop were not run.
-- Chapter 66 is A2A-style, not a byte-for-byte implementation of the official protocol.
+- Chapter 48 Colab snippets (CUDA timing, Triton) and Chapter 53 Anthropic tool loop were not run.
+- Chapter 55 is A2A-style, not a byte-for-byte implementation of the official protocol.
 - Docker image and GitHub Actions workflow in projects/deploy were not executed.
 - No independent clean-machine run of every notebook yet.
 
